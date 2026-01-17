@@ -1,0 +1,277 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #000000;
+}
+
+/* HEADER MODERNO */
+.main-header {
+  position: sticky;
+  top: 0;
+  background: #fff;
+  z-index: 100;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.header-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  width: 60px;
+}
+
+/* NAV */
+.nav a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  font-size: 15px;
+  position: relative;
+}
+
+/* subrayado elegante */
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: #000;
+  transition: width 0.3s ease;
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+/* 📱 MOBILE */
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .nav a {
+    margin: 0 12px;
+    font-size: 14px;
+  }
+}
+
+
+.logo {
+  width: 70px;
+}
+
+nav a {
+  color: #000;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+}
+
+.hero h1 {
+  font-size: 38px;
+  font-weight: 700;
+}
+
+.hero p {
+  margin-top: 10px;
+  color: #555;
+}
+
+/* SECTION */
+.section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 40px;
+}
+
+/* GRID */
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+/* ITEM */
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* IMAGEN */
+.img-wrap {
+  background: #000;
+  border-radius: 16px;
+  padding: 16px;
+  transition: all 0.3s ease;
+}
+
+.img-wrap img {
+  height: 200px;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.item:hover img {
+  transform: scale(1.08);
+}
+
+.item:hover .img-wrap {
+  background: #111;
+}
+
+/* INFO */
+.info {
+  margin-top: 12px;
+}
+
+.nombre {
+  font-size: 14px;
+}
+
+.precio {
+  font-weight: 600;
+}
+
+/* PERSONALIZACIÓN CARD */
+.custom-card {
+  background: #f4f4f4;
+  padding: 40px;
+  border-radius: 20px;
+  max-width: 520px;
+  margin: 0 auto;
+  box-shadow: 0 18px 45px rgba(0,0,0,0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.custom-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 28px 65px rgba(0, 0, 0, 0.18);
+}
+
+.custom-card ul {
+  list-style: none;
+  margin-bottom: 30px;
+}
+
+.custom-card li {
+  margin-bottom: 14px;
+  font-weight: 500;
+}
+
+.custom-card li::before {
+  content: "✔ ";
+}
+
+.custom-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* ANIMACIÓN SCROLL */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  border-top: 1px solid #ddd;
+  margin-top: 50px;
+}
+/* FUENTE GENERAL */
+* {
+  font-family: 'Inter', sans-serif;
+}
+
+/* PERSONALIZACION */
+.personalizacion-box {
+  max-width: 500px;
+  margin: 30px auto 0;
+  padding: 30px;
+  border: 1px solid #e0e0e0;
+  border-radius: 14px;
+}
+
+.personalizacion-box ul {
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+.personalizacion-box li {
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.personalizacion-box .extra {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* CONTACTO ICONOS */
+.contact-icons {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 30px;
+}
+
+.icon {
+  text-decoration: none;
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+.icon i {
+  font-size: 38px;
+  margin-bottom: 8px;
+}
+
+.icon span {
+  font-size: 14px;
+}
+
+.icon:hover {
+  transform: translateY(-6px);
+}
+
